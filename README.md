@@ -13,7 +13,7 @@
   <img src="https://img.shields.io/badge/АРКАДА-17_игр_онлайн-111318?style=for-the-badge&logo=gamepad&logoColor=D3FA74&labelColor=181B22" alt="АРКАДА" />
 </a>
 <a href="https://github.com/C0RSAP/chrome-smooth-flow">
-  <img src="https://img.shields.io/badge/Chrome_Smooth_Flow-v2.2-111318?style=for-the-badge&logo=googlechrome&logoColor=F5F7FB&labelColor=181B22" alt="Chrome Smooth Flow" />
+  <img src="https://img.shields.io/badge/Chrome_Smooth_Flow-v2.3-111318?style=for-the-badge&logo=googlechrome&logoColor=F5F7FB&labelColor=181B22" alt="Chrome Smooth Flow" />
 </a>
 
 <br />
@@ -45,11 +45,11 @@
     </td>
     <td width="50%" valign="top">
       <h3>✨ <a href="https://github.com/C0RSAP/chrome-smooth-flow">Chrome Smooth Flow</a></h3>
-      <p>Апгрейд Google Chrome в стиле Space Gray с установкой в одну команду PowerShell.</p>
+      <p>Апгрейд Chrome, Edge и Яндекс Браузера с интерактивным установщиком в 1 команду.</p>
       <ul>
         <li>🌊 Инерционный скролл <b>как на macOS</b> (60–144+ Гц)</li>
-        <li>🪟 Стеклянная <b>новая вкладка</b> + Google ИИ + Яндекс Погода</li>
-        <li>⚡ Автонастройка GPU-флагов плавности и темы</li>
+        <li>🪟 Стеклянная <b>новая вкладка</b> (в т.ч. автоподмена Табло Яндекса)</li>
+        <li>⚡ Выбор браузера, тема Space Gray и GPU-флаги плавности</li>
       </ul>
       <p>
         <a href="https://github.com/C0RSAP/chrome-smooth-flow"><b>Открыть проект ↗</b></a> ·
